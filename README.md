@@ -17,5 +17,5 @@ This was a school group project. The project was completed by a team; my contrib
 
 ## Project links
 ## Project links
-- [School project PDF](school-project-materials/RenewIt-Project.pdf)
+- [School project PDF](school-project-materials/Renew-it.pdf)
 - [Open the Figma prototype](https://www.figma.com/proto/NlIgU5t4GwkkbRlHpyB1oB/Untitled?node-id=2-3&t=Q8VZoWCBzeIuH1X3-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A3)
